@@ -1,0 +1,63 @@
+[
+    {
+        "part": "532-411",
+        "name": "2\" x 4' Eye and Eye Polyester Sling — 2-Ply",
+        "image": [
+            [
+                {
+                    "title": "smallImagePath",
+                    "value": "https://res.cloudinary.com/tacoma-screw-products/image/upload/f_auto,t_product-small/Images/532-411_prt.jpg"
+                },
+                {
+                    "title": "mediumImagePath",
+                    "value": "https://res.cloudinary.com/tacoma-screw-products/image/upload/f_auto,t_product-medium/Images/532-411_prt.jpg"
+                },
+                {
+                    "title": "largeImagePath",
+                    "largeImagePath": "https://res.cloudinary.com/tacoma-screw-products/image/upload/f_auto,t_product-large/Images/532-411_prt.jpg"
+                }
+            ]
+        ],
+        "ApiData": {
+            "productId": "5b74c09d-6deb-45f6-a16b-ab9101524ee3",
+            "unitOfMeasure": "EA",
+            "qtyOrdered": 1
+        },
+        "price": 13.99,
+        "description": "• Web sling made with a loop eye on each end that is at a right angle to the plane of the sling body<br> • Commonly referred to as a twisted eye sling<br> • Suitable for all hitches, but recommended particularly for choker hitch application<br> • Pro-Edge® slings feature structural edge reinforcement with twisted tire cord yarns for maximum resistance to wear and abrasion<br> • Everyday use in good to rugged lifting conditions",
+        "item_Speces": [
+            {
+                "title": "Basket",
+                "values": "12800"
+            },
+            {
+                "title": "Choker",
+                "values": "5120"
+            },
+            {
+                "title": "Length",
+                "values": "4'"
+            },
+            {
+                "title": "Material",
+                "values": "Polyester"
+            },
+            {
+                "title": "Style",
+                "values": "Eye & Eye"
+            },
+            {
+                "title": "Type",
+                "values": "Sling"
+            },
+            {
+                "title": "Vertical",
+                "values": "6400"
+            },
+            {
+                "title": "Width",
+                "values": "2\""
+            }
+        ]
+    }
+] 
